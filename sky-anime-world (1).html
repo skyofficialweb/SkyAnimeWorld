@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080912">
+<meta name="description" content="SKY ANIME WORLD — Discover anime, manga, and your next favorite story.">
+<title>SKY ANIME WORLD</title>
+<style>
+:root{--bg:#080912;--panel:#111522;--panel2:#171d2d;--text:#f7f8ff;--muted:#9aa3b8;--accent:#8b5cf6;--cyan:#22d3ee;--line:#252b3d;--good:#39d98a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}.app{min-height:100vh;padding-bottom:82px}.topbar{height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;z-index:20;background:rgba(8,9,18,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.06)}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.4px;font-size:20px}.brand-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--cyan));display:grid;place-items:center;color:white;font-weight:1000;box-shadow:0 5px 25px #8b5cf655}.brand span:last-child{color:#fff}.brand em{font-style:normal;color:#a78bfa}.top-actions{display:flex;align-items:center;gap:10px}.icon-btn,.profile-btn{border:1px solid var(--line);background:#151a28;color:white;border-radius:12px;padding:9px 12px}.profile-btn{border-radius:50%;width:40px;height:40px;font-weight:800;background:linear-gradient(135deg,#7c3aed,#0891b2)}.search-wrap{display:none;position:absolute;right:5%;top:60px;background:#121827;border:1px solid var(--line);padding:10px;border-radius:14px;width:min(360px,90vw);box-shadow:0 15px 45px #0009}.search-wrap.show{display:block}.search-wrap input{width:100%;background:#080d18;border:1px solid #30384d;border-radius:9px;color:white;padding:12px;outline:none}.hero{margin:20px auto 0;width:90%;max-width:1400px;min-height:440px;border-radius:24px;overflow:hidden;position:relative;background:radial-gradient(circle at 75% 28%,#b34bf066,transparent 30%),radial-gradient(circle at 60% 80%,#087eaa77,transparent 34%),linear-gradient(115deg,#15122c,#291446 48%,#071b2c);border:1px solid #514078;box-shadow:0 20px 70px #0008}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080912 0%,rgba(8,9,18,.88) 35%,rgba(8,9,18,.1) 100%),radial-gradient(ellipse at 76% 48%,#f0abff22,transparent 45%)}.hero-art{position:absolute;right:5%;top:7%;height:86%;width:45%;display:flex;align-items:center;justify-content:center;font-size:clamp(130px,23vw,290px);filter:drop-shadow(0 15px 30px #0009);opacity:.9;transform:rotate(-8deg)}.hero-content{position:relative;z-index:1;padding:58px 6%;max-width:650px}.eyebrow{color:#c4b5fd;font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,64px);line-height:1.02;margin:13px 0}.hero p{color:#c6c9d8;line-height:1.65;max-width:520px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tag{font-size:12px;color:#e6e7f3;border:1px solid #ffffff35;background:#ffffff12;padding:6px 10px;border-radius:30px}.primary,.secondary,.ghost{border:0;border-radius:12px;padding:12px 19px;font-weight:800}.primary{background:linear-gradient(100deg,#8b5cf6,#6d5dfc);color:white;box-shadow:0 8px 25px #8b5cf644}.secondary{background:#ffffffeb;color:#10111a}.ghost{background:#ffffff15;color:white;border:1px solid #ffffff24}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap}.section{width:90%;max-width:1400px;margin:34px auto}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:15px;gap:12px}.section h2{font-size:21px;margin:0}.section-sub{color:var(--muted);font-size:12px;margin-top:5px}.see-all{border:0;background:none;color:#b9a5ff;font-weight:700}.chips{display:flex;gap:8px;overflow:auto;padding:2px 0 14px;scrollbar-width:none}.chip{white-space:nowrap;background:#141a29;color:#aeb6ca;border:1px solid #293149;padding:8px 14px;border-radius:30px}.chip.active{background:#39266c;border-color:#8b5cf6;color:#fff}.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:15px}.card{min-width:0;cursor:pointer}.poster{height:220px;border-radius:14px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:68px;isolation:isolate;box-shadow:0 8px 25px #0005;transition:.25s}.card:hover .poster{transform:translateY(-5px);box-shadow:0 15px 32px #0008}.poster:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,#05060ddf);z-index:-1}.poster:after{content:"";position:absolute;inset:0;border:1px solid #ffffff16;border-radius:14px}.poster .poster-title{position:absolute;bottom:12px;left:12px;right:10px;font-size:15px;font-weight:1000;letter-spacing:.5px;text-shadow:0 2px 8px #000}.poster .rank{position:absolute;top:9px;left:9px;background:#080912bb;border:1px solid #ffffff33;border-radius:7px;padding:4px 7px;font-size:10px;font-weight:800}.poster .type{position:absolute;top:9px;right:9px;background:#8b5cf6dd;border-radius:7px;padding:4px 7px;font-size:9px;font-weight:900}.card h3{font-size:14px;margin:10px 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta{font-size:11px;color:var(--muted)}.empty{color:var(--muted);padding:24px;background:var(--panel);border-radius:14px}.banner{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(110deg,#21143f,#102a3a);border:1px solid #403466;border-radius:20px;padding:22px 26px}.banner h3{margin:0 0 7px;font-size:20px}.banner p{margin:0;color:#c1c5d5;font-size:13px}.banner .crown{font-size:50px}.bottomnav{position:fixed;z-index:30;bottom:0;left:0;right:0;height:72px;background:rgba(12,15,25,.96);backdrop-filter:blur(16px);border-top:1px solid #242a3b;display:flex;justify-content:space-around;align-items:center;padding-bottom:env(safe-area-inset-bottom)}.navitem{border:0;background:none;color:#778197;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;min-width:58px}.navitem b{font-size:21px;font-weight:500}.navitem.active{color:#c4b5fd}.page{display:none}.page.active{display:block}.page-title{width:90%;max-width:1400px;margin:30px auto 18px}.page-title h1{margin:0 0 6px}.page-title p{color:var(--muted);margin:0}.library-grid{width:90%;max-width:1400px;margin:0 auto}.modal{position:fixed;inset:0;background:#000b;z-index:60;display:none;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.modal-box{width:min(620px,100%);max-height:90vh;overflow:auto;background:#111725;border:1px solid #343d55;border-radius:20px;box-shadow:0 25px 90px #000c}.modal-top{height:180px;display:flex;align-items:center;justify-content:center;font-size:90px;position:relative}.close{position:absolute;right:13px;top:13px;background:#080912aa;color:white;border:1px solid #ffffff33;border-radius:50%;width:36px;height:36px}.modal-body{padding:22px}.modal-body h2{margin:0 0 8px}.modal-body p{color:#b9c0d1;line-height:1.6}.modal-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#20283a;border:1px solid #3d4962;color:white;padding:11px 17px;border-radius:30px;z-index:100;display:none;box-shadow:0 10px 30px #0008}.toast.show{display:block}.form-field{width:100%;margin:8px 0;padding:12px;border:1px solid #303a51;background:#090e19;color:white;border-radius:10px}.profile-panel{width:90%;max-width:700px;margin:20px auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.settings-row{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}.reader-page{min-height:360px;border-radius:15px;background:linear-gradient(145deg,#20133a,#101c32);display:grid;place-items:center;text-align:center;padding:25px;font-size:22px;line-height:1.7}.footer{text-align:center;color:#687287;font-size:11px;padding:28px 10px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.poster{height:210px}}
+@media(max-width:650px){.topbar{height:60px;padding:0 4%}.brand{font-size:17px}.hero{width:92%;min-height:470px;margin-top:12px}.hero-art{right:-2%;top:4%;width:60%;height:50%;font-size:180px;opacity:.65}.hero:before{background:linear-gradient(180deg,rgba(8,9,18,.25),#080912 64%)}.hero-content{padding:205px 22px 25px}.hero h1{font-size:39px}.hero p{font-size:13px}.section,.page-title{width:92%;margin-top:27px}.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.poster{height:170px;font-size:53px}.card h3{font-size:12px}.banner{padding:18px}.banner h3{font-size:17px}.section h2{font-size:18px}.bottomnav{height:68px}.navitem{font-size:9px}.navitem b{font-size:19px}}
+@media(max-width:390px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.poster{height:210px}.hero-content{padding-top:190px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">S</span><span>SKY <em>ANIME</em> WORLD</span></div>
+  <div class="top-actions">
+    <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+    <button class="profile-btn" id="profileTop" aria-label="Profile">S</button>
+  </div>
+  <div class="search-wrap" id="searchWrap"><input id="searchInput" placeholder="Search anime or manga..." autocomplete="off"></div>
+</header>
+
+<main id="homePage" class="page active">
+  <section class="hero">
+    <div class="hero-art">⚔️</div>
+    <div class="hero-content">
+      <div class="eyebrow">✦ FEATURED ANIME · SKY PICK</div>
+      <h1>SHADOW<br>ASCENSION</h1>
+      <p>A quiet hero awakens an ancient power and discovers that the fate of every kingdom rests in his hands.</p>
+      <div class="tags"><span class="tag">Action</span><span class="tag">Fantasy</span><span class="tag">Adventure</span><span class="tag">2026</span></div>
+      <div class="hero-buttons"><button class="secondary" onclick="openTitle('shadow')">▶ &nbsp; Explore</button><button class="ghost" onclick="addToList('shadow')">＋ &nbsp; My List</button></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>Explore Categories</h2><div class="section-sub">Find your next favorite world</div></div></div>
+    <div class="chips" id="categoryChips">
+      <button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Action">Action</button><button class="chip" data-filter="Fantasy">Fantasy</button><button class="chip" data-filter="Romance">Romance</button><button class="chip" data-filter="Adventure">Adventure</button><button class="chip" data-filter="Drama">Drama</button><button class="chip" data-filter="Mystery">Mystery</button>
+    </div>
+  </section>
+  <section class="section"><div class="section-head"><div><h2>🔥 Trending Anime</h2><div class="section-sub">Popular with the SKY community</div></div><button class="see-all" onclick="showPage('anime')">See all →</button></div><div class="cards" id="trendingCards"></div></section>
+  <section class="section"><div class="banner"><div><h3>✨ Unlock SKY PRO</h3><p>Explore the Pro concept: ad-free browsing, personal lists and future premium features.</p><button class="primary" style="margin-top:14px" onclick="showPage('membership')">Explore Membership</button></div><div class="crown">👑</div></div></section>
+  <section class="section"><div class="section-head"><div><h2>📺 Latest Episodes</h2><div class="section-sub">Recently added to the catalogue</div></div></div><div class="cards" id="latestCards"></div></section>
+  <section class="section"><div class="section-head"><div><h2>📚 Manga Collection</h2><div class="section-sub">Read your next adventure</div></div><button class="see-all" onclick="showPage('manga')">See all →</button></div><div class="cards" id="mangaCards"></div></section>
+</main>
+
+<section id="animePage" class="page">
+  <div class="page-title"><h1>Anime Library</h1><p>Browse the catalogue and filter by genre.</p></div>
+  <div class="section" style="margin-top:0"><div class="chips" id="animeChips"><button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Action">Action</button><button class="chip" data-filter="Fantasy">Fantasy</button><button class="chip" data-filter="Romance">Romance</button><button class="chip" data-filter="Adventure">Adventure</button><button class="chip" data-filter="Mystery">Mystery</button></div></div>
+  <div class="library-grid"><div class="cards" id="animeAllCards"></div></div>
+</section>
+
+<section id="mangaPage" class="page">
+  <div class="page-title"><h1>Manga Library</h1><p>Discover illustrated stories and sample reading pages.</p></div>
+  <div class="library-grid"><div class="cards" id="mangaAllCards"></div></div>
+</section>
+
+<section id="listPage" class="page">
+  <div class="page-title"><h1>My List ❤️</h1><p>Your saved anime and manga are stored on this device.</p></div>
+  <div class="library-grid"><div class="cards" id="savedCards"></div></div>
+</section>
+
+<section id="membershipPage" class="page">
+  <div class="page-title"><h1>Membership</h1><p>Choose how you want to experience SKY ANIME WORLD.</p></div>
+  <div class="section" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px">
+    <div class="profile-panel"><div class="eyebrow">START HERE</div><h2>Free</h2><h1>₹0 <small style="font-size:13px;color:#9aa3b8">/ forever</small></h1><p style="color:#aab2c5">Browse the catalogue, explore details and save favourites.</p><ul><li>Anime & manga catalogue</li><li>Personal watchlist</li><li>Sample reader / preview</li></ul><button class="ghost" style="width:100%" onclick="choosePlan('Free')">Current free option</button></div>
+    <div class="profile-panel" style="border-color:#8b5cf6"><div class="eyebrow">COMING SOON</div><h2>👑 Pro</h2><h1>₹99 <small style="font-size:13px;color:#9aa3b8">/ month (proposed)</small></h1><p style="color:#aab2c5">A future premium tier for extra features.</p><ul><li>Ad-free experience (planned)</li><li>Advanced collections (planned)</li><li>Premium themes (planned)</li></ul><button class="primary" style="width:100%" onclick="toast('Pro membership is a demo. Payments are not enabled.')">Notify me</button></div>
+  </div>
+  <p style="text-align:center;color:#788198;font-size:12px">Demo membership only. No payment is collected and no premium access is sold in this prototype.</p>
+</section>
+
+<section id="profilePage" class="page">
+  <div class="page-title"><h1>Your Profile</h1><p>Manage your local demo profile and preferences.</p></div>
+  <div class="profile-panel"><div style="display:flex;align-items:center;gap:14px"><div class="profile-btn" style="width:58px;height:58px;display:grid;place-items:center;font-size:23px">S</div><div><h2 style="margin:0">SKY Viewer</h2><span style="color:#9aa3b8;font-size:12px">Free member · This device</span></div></div><input class="form-field" id="userName" placeholder="Your display name"><button class="primary" onclick="saveProfile()">Save Profile</button><div class="settings-row"><span>Membership</span><b>Free</b></div><div class="settings-row"><span>Saved titles</span><b id="savedCount">0</b></div><div class="settings-row"><span>Theme</span><b>Dark</b></div><div class="settings-row"><span>Data</span><button class="ghost" onclick="clearSaved()">Clear My List</button></div></div>
+</section>
+
+<section id="readerPage" class="page">
+  <div class="page-title"><button class="ghost" onclick="showPage('manga')">← Back to Manga</button><h1 id="readerTitle" style="margin-top:18px">Manga Reader</h1><p>Sample reading preview</p></div>
+  <div class="section"><div class="reader-page" id="readerContent">PAGE 01<br><span style="font-size:65px">🌙</span><br><small style="font-size:13px;color:#c5bddf">A new journey begins...</small></div><div style="display:flex;justify-content:space-between;margin-top:12px"><button class="ghost" onclick="readerStep(-1)">← Previous</button><span id="readerPageNo" style="align-self:center;color:#9aa3b8">Page 1 / 3</span><button class="primary" onclick="readerStep(1)">Next →</button></div></div>
+</section>
+
+<section id="settingsPage" class="page">
+  <div class="page-title"><h1>Settings</h1><p>About this SKY ANIME WORLD demo.</p></div>
+  <div class="profile-panel"><div class="settings-row"><span>App version</span><b>1.0.0 Demo</b></div><div class="settings-row"><span>Appearance</span><b>Dark mode</b></div><div class="settings-row"><span>Storage</span><b>Local device</b></div><div class="settings-row"><span>Content source</span><b>Demo catalogue</b></div><p style="color:#9aa3b8;font-size:12px;line-height:1.6">This is a front-end prototype. It does not host or stream copyrighted anime episodes. Add only content you own, have licensed, or are authorized to distribute.</p></div>
+</section>
+
+<footer class="footer">© 2026 SKY ANIME WORLD · Made for anime fans</footer>
+<nav class="bottomnav">
+  <button class="navitem active" data-page="home"><b>⌂</b>Home</button>
+  <button class="navitem" data-page="anime"><b>▣</b>Anime</button>
+  <button class="navitem" data-page="manga"><b>▤</b>Manga</button>
+  <button class="navitem" data-page="list"><b>♡</b>My List</button>
+  <button class="navitem" data-page="profile"><b>◉</b>Profile</button>
+</nav>
+</div>
+
+<div class="modal" id="detailModal"><div class="modal-box"><div class="modal-top" id="modalArt"><button class="close" onclick="closeModal()">✕</button><span id="modalEmoji">⚔️</span></div><div class="modal-body"><div class="eyebrow" id="modalType">ANIME · FEATURED</div><h2 id="modalTitle">Title</h2><div class="meta" id="modalMeta"></div><p id="modalDesc"></p><div class="modal-actions"><button class="primary" id="modalPlay">▶ Preview</button><button class="ghost" id="modalSave">＋ My List</button></div><p style="font-size:11px;color:#7f8aa1">Preview mode: this prototype uses sample information and does not provide unauthorized streams.</p></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const titles=[
+{id:'shadow',name:'Shadow Ascension',kind:'Anime',genre:['Action','Fantasy','Adventure'],year:2026,rating:'9.4',emoji:'⚔️',colors:['#28104d','#0b4961'],desc:'A quiet hero awakens an ancient power and discovers that the fate of every kingdom rests in his hands.',label:'FEATURED'},
+{id:'star',name:'Starbound Hearts',kind:'Anime',genre:['Romance','Drama'],year:2025,rating:'8.8',emoji:'🌌',colors:['#401b61','#174c71'],desc:'Two strangers meet beneath a meteor shower and find their lives connected by an impossible promise.'},
+{id:'crimson',name:'Crimson Ronin',kind:'Anime',genre:['Action','Adventure'],year:2025,rating:'9.1',emoji:'🗡️',colors:['#6b1729','#1d162c'],desc:'A wandering swordsman returns to a city ruled by a secret order.'},
+{id:'moon',name:'Moonlit Academy',kind:'Anime',genre:['Fantasy','Mystery'],year:2024,rating:'8.6',emoji:'🌙',colors:['#192e62','#54327a'],desc:'At a school for gifted mages, one student discovers a forbidden room.'},
+{id:'echo',name:'Echoes of Tomorrow',kind:'Anime',genre:['Drama','Mystery'],year:2025,rating:'8.7',emoji:'⏳',colors:['#14515a','#25234f'],desc:'A young inventor receives messages from a future that should not exist.'},
+{id:'wild',name:'Wild Spirit',kind:'Anime',genre:['Adventure','Fantasy'],year:2024,rating:'8.5',emoji:'🐉',colors:['#15543e','#182b47'],desc:'A village apprentice sets out to find the last guardian dragon.'},
+{id:'neon',name:'Neon Velocity',kind:'Anime',genre:['Action','Sci-Fi'],year:2026,rating:'8.9',emoji:'🏍️',colors:['#5b1c6d','#0b5060'],desc:'In a city that never sleeps, a street racer uncovers a digital conspiracy.'},
+{id:'garden',name:'The Glass Garden',kind:'Anime',genre:['Romance','Fantasy'],year:2023,rating:'8.4',emoji:'🌺',colors:['#6a315c','#245c5b'],desc:'A florist finds a doorway to a world that blooms only at night.'},
+{id:'titan',name:'Titan Breaker',kind:'Anime',genre:['Action','Fantasy'],year:2025,rating:'9.0',emoji:'🛡️',colors:['#573018','#24243f'],desc:'A young defender stands between the last city and colossal ancient beasts.'},
+{id:'manga1',name:'Skybound Chapter',kind:'Manga',genre:['Adventure','Fantasy'],year:2026,rating:'9.2',emoji:'📖',colors:['#253a76','#12616a'],desc:'A manga adventure about a map that redraws itself every midnight.'},
+{id:'manga2',name:'Silent Blade',kind:'Manga',genre:['Action','Mystery'],year:2025,rating:'8.9',emoji:'🥷',colors:['#4c1b35','#172a46'],desc:'A masked messenger carries secrets that could end a war.'},
+{id:'manga3',name:'Petal Promise',kind:'Manga',genre:['Romance','Drama'],year:2024,rating:'8.7',emoji:'🌸',colors:['#76375c','#382e68'],desc:'A gentle story of friendship, music and a promise made in spring.'}
+];
+const $=id=>document.getElementById(id);
+let activeFilter='All',selected=null,readerPage=1;
+let saved=JSON.parse(localStorage.getItem('skySaved')||'[]');
+function poster(t,i=0){return `<div class="poster" style="background:radial-gradient(circle at 70% 22%,${t.colors[1]},transparent 38%),linear-gradient(145deg,${t.colors[0]},#0a0d18)"><span>${t.emoji}</span>${t.label?`<span class="rank">${t.label}</span>`:''}<span class="type">${t.kind.toUpperCase()}</span><span class="poster-title">${t.name.toUpperCase()}</span></div>`}
+function card(t,i=0){return `<article class="card" onclick="openTitle('${t.id}')">${poster(t,i)}<h3>${t.name}</h3><div class="meta">${t.year} · ⭐ ${t.rating} · ${t.genre[0]}</div></article>`}
+function render(){const anime=titles.filter(t=>t.kind==='Anime'),manga=titles.filter(t=>t.kind==='Manga');$('trendingCards').innerHTML=anime.slice(0,6).map(card).join('');$('latestCards').innerHTML=[...anime].reverse().slice(0,6).map(card).join('');$('mangaCards').innerHTML=manga.map(card).join('');$('animeAllCards').innerHTML=filterTitles(anime).map(card).join('')||'<div class="empty">No titles in this category yet.</div>';$('mangaAllCards').innerHTML=manga.map(card).join('');$('savedCards').innerHTML=titles.filter(t=>saved.includes(t.id)).map(card).join('')||'<div class="empty">Your list is empty. Open a title and tap “My List” to save it.</div>';$('savedCount').textContent=saved.length}
+function filterTitles(list){return list.filter(t=>activeFilter==='All'||t.genre.includes(activeFilter))}
+function showPage(name){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));const page=$(name+'Page');if(page)page.classList.add('active');document.querySelectorAll('.navitem').forEach(b=>b.classList.toggle('active',b.dataset.page===name));if(name==='list')render();window.scrollTo({top:0,behavior:'smooth'});$('searchWrap').classList.remove('show')}
+document.querySelectorAll('.navitem').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function openTitle(id){const t=titles.find(x=>x.id===id);if(!t)return;selected=t;$('modalTitle').textContent=t.name;$('modalType').textContent=t.kind.toUpperCase()+' · '+t.genre.join(' / ');$('modalMeta').textContent=`${t.year}  ·  ★ ${t.rating}  ·  ${t.kind}`;$('modalDesc').textContent=t.desc;$('modalEmoji').textContent=t.emoji;$('modalArt').style.background=`radial-gradient(circle at 70% 20%,${t.colors[1]},transparent 40%),linear-gradient(135deg,${t.colors[0]},#080912)`;$('modalSave').textContent=saved.includes(id)?'✓ Saved':'＋ My List';$('modalPlay').textContent=t.kind==='Manga'?'Read Preview':'▶ Preview';$('detailModal').classList.add('show')}
+function closeModal(){$('detailModal').classList.remove('show')}
+$('detailModal').addEventListener('click',e=>{if(e.target===$('detailModal'))closeModal()});
+function addToList(id){if(saved.includes(id)){saved=saved.filter(x=>x!==id);toast('Removed from My List')}else{saved.push(id);toast('Added to My List ❤️')}localStorage.setItem('skySaved',JSON.stringify(saved));render();if(selected&&selected.id===id)$('modalSave').textContent=saved.includes(id)?'✓ Saved':'＋ My List'}
+$('modalSave').onclick=()=>selected&&addToList(selected.id);
+$('modalPlay').onclick=()=>{if(!selected)return;const t=selected;closeModal();if(t.kind==='Manga'){openReader(t)}else{toast('Preview only — connect an authorized video source to enable playback.')}};
+function openReader(t){$('readerTitle').textContent=t.name;$('readerPageNo').textContent='Page 1 / 3';readerPage=1;updateReader();showPage('reader')}
+function updateReader(){const pages=['A new journey begins beneath the endless sky.','A distant voice echoes: “Your story is not over.”','The next chapter awaits. Keep exploring!'];$('readerContent').innerHTML=`PAGE 0${readerPage}<br><span style="font-size:65px">${['🌙','⚡','🌅'][readerPage-1]}</span><br><small style="font-size:13px;color:#c5bddf">${pages[readerPage-1]}</small>`;$('readerPageNo').textContent=`Page ${readerPage} / 3`}
+function readerStep(n){readerPage=Math.max(1,Math.min(3,readerPage+n));updateReader()}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2300)}
+$('searchToggle').onclick=()=>{$('searchWrap').classList.toggle('show');if($('searchWrap').classList.contains('show'))$('searchInput').focus()};
+$('searchInput').addEventListener('input',e=>{const q=e.target.value.toLowerCase().trim();const matches=titles.filter(t=>(t.name+' '+t.genre.join(' ')+' '+t.kind).toLowerCase().includes(q));$('animeAllCards').innerHTML=matches.map(card).join('')||'<div class="empty">No matching titles found.</div>';showPage('anime');$('searchWrap').classList.add('show')});
+function wireChips(id){$(id).querySelectorAll('.chip').forEach(b=>b.onclick=()=>{activeFilter=b.dataset.filter;$(id).querySelectorAll('.chip').forEach(c=>c.classList.toggle('active',c===b));$('categoryChips').querySelectorAll('.chip').forEach(c=>c.classList.toggle('active',c.dataset.filter===activeFilter));$('animeChips').querySelectorAll('.chip').forEach(c=>c.classList.toggle('active',c.dataset.filter===activeFilter));$('animeAllCards').innerHTML=filterTitles(titles.filter(t=>t.kind==='Anime')).map(card).join('')||'<div class="empty">No titles in this category yet.</div>'})}
+wireChips('categoryChips');wireChips('animeChips');
+$('profileTop').onclick=()=>showPage('profile');
+function saveProfile(){const name=$('userName').value.trim();if(!name){toast('Enter a display name first');return}localStorage.setItem('skyName',name);toast('Profile saved')}
+function clearSaved(){if(confirm('Clear all saved titles from this device?')){saved=[];localStorage.setItem('skySaved','[]');render();toast('My List cleared')}}
+function choosePlan(plan){toast(plan+' plan selected')}
+render();$('userName').value=localStorage.getItem('skyName')||'';
+</script>
+</body>
+</html>
